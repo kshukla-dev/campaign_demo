@@ -241,7 +241,7 @@ export default function GlobalReferralProgrammePage() {
                   <div className="grp-reward-split">
                     <div className="grp-reward-tier">
                       <strong>€600</strong>
-                      <span>When your referral becomes a qualifying J&amp;F client</span>
+                      <span>When your referral becomes a Jackson & Frank  client</span>
                     </div>
                     <div className="grp-reward-tier">
                       <strong>+ €1,200</strong>
