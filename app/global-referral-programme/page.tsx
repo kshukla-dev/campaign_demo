@@ -103,7 +103,7 @@ const faqItems = [
   {
     question: 'When will I receive my reward?',
     answer:
-      '€600 when your referral becomes a qualifying Jackson & Frank client, plus €1,200 after six months of active cooperation, subject to the programme conditions.',
+      '€600 when your referral becomes a Jackson & Frank client, plus €1,200 after six months of active cooperation, subject to the programme conditions.',
   },
   {
     question: 'Can I refer more than one company?',
