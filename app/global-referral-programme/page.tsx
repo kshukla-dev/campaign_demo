@@ -41,7 +41,7 @@ import {
 const HS_EMBED_SRC = 'https://js-eu1.hsforms.net/forms/embed/145156571.js'
 const HS_FORM_HTML =
   '<div class="hs-form-frame w-full relative z-10" data-region="eu1" ' +
-  'data-form-id="ae5f8766-1a3f-4da7-8886-6ab2b92c3780" data-portal-id="145156571"></div>' +
+  'data-form-id="222670cf-e746-486b-bb85-9d62abb4193a" data-portal-id="145156571"></div>' +
   `<script>window.__hsFormsEmbed=true</script><script src="${HS_EMBED_SRC}" async></script>`
 
 const HubSpotFormEmbed = React.memo(function HubSpotFormEmbed() {
