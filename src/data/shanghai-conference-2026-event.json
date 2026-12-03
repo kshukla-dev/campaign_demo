@@ -1,0 +1,151 @@
+{
+  "metadata": {
+    "title": "Shanghai Conference on International Business Cooperation",
+    "description": "Chloe Xu, Global HR Expert at Jackson & Frank, joined a roundtable at the Shanghai Conference on International Business Cooperation on China-Europe workplace differences.",
+    "path": "/resources/events/shanghai-international-business-cooperation-2026",
+    "breadcrumbName": "Shanghai Conference 2026",
+    "date": "2026-11-06",
+    "image": "/events/shanghai-2026/roundtable-panel.webp"
+  },
+  "hero": {
+    "tag": "Event recap",
+    "titleLead": "Jackson & Frank joins the",
+    "titleAccent": "Shanghai Conference on International Business Cooperation",
+    "intro": "Exploring global expansion opportunities and China-Europe workplace differences with nearly 300 international guests, business leaders and professional service organisations.",
+    "facts": [
+      {
+        "label": "Date",
+        "value": "November 6, 2026"
+      },
+      {
+        "label": "Venue",
+        "value": "Global Harbor, Shanghai"
+      },
+      {
+        "label": "Participants",
+        "value": "Nearly 300"
+      }
+    ],
+    "image": {
+      "src": "/events/shanghai-2026/roundtable-panel.webp",
+      "alt": "Roundtable discussion on stage at the Shanghai Conference on International Business Cooperation, with Chloe Xu of Jackson & Frank on the panel",
+      "width": 1922,
+      "height": 1279
+    }
+  },
+  "overview": {
+    "tag": "The conference",
+    "title": "Bringing together resources for global expansion",
+    "paragraphs": [
+      "On November 6, the Shanghai Conference on International Business Cooperation was held at Global Harbor in Shanghai. It was co-hosted by the Overseas Chinese Affairs Office of the Shanghai Municipal People's Government, the Shanghai Federation of Industry and Commerce, and the Shanghai Federation of Returned Overseas Chinese, and organised by the Changning District People's Government.",
+      "The event brought together nearly 300 participants, including international guests, business leaders and representatives from professional service organisations.",
+      "Focusing on the international expansion needs of businesses, the conference brought together diverse resources and stakeholders to explore new approaches to supporting global business expansion and strengthening cross-border cooperation."
+    ],
+    "organisers": [
+      {
+        "role": "Co-host",
+        "name": "Overseas Chinese Affairs Office of the Shanghai Municipal People's Government"
+      },
+      {
+        "role": "Co-host",
+        "name": "Shanghai Federation of Industry and Commerce"
+      },
+      {
+        "role": "Co-host",
+        "name": "Shanghai Federation of Returned Overseas Chinese"
+      },
+      {
+        "role": "Organiser",
+        "name": "Changning District People's Government"
+      }
+    ]
+  },
+  "speaker": {
+    "name": "Chloe Xu",
+    "role": "Global HR Expert, Jackson & Frank",
+    "session": "Business Networking Session for Europe, Africa, and Latin America",
+    "summary": "Chloe Xu was invited to take part in a roundtable discussion during the Business Networking Session for Europe, Africa, and Latin America. She shared insights into workplace cultural differences between China and Europe, and practical considerations for Chinese companies setting up and managing local operations overseas.",
+    "image": {
+      "src": "/events/shanghai-2026/chloe-xu-speaking.webp",
+      "alt": "Chloe Xu, Global HR Expert at Jackson & Frank, speaking during the roundtable",
+      "width": 1922,
+      "height": 1279
+    }
+  },
+  "parts": [
+    {
+      "label": "Part 1",
+      "title": "China-Europe workplace differences: localisation starts with understanding people",
+      "paragraphs": [
+        "During the roundtable, Chloe Xu drew on management practices in both Chinese and European companies to highlight differences in workplace culture, communication styles and management approaches. She also explored how these differences influence overseas team development for Chinese businesses.",
+        "As Chinese companies accelerate their international expansion, entering overseas markets involves more than market access and business operations. Companies must also navigate local labour regulations, employment practices and cross-cultural management challenges.",
+        "For businesses expanding into Europe, understanding local talent markets, respecting cultural differences, and establishing management practices aligned with local regulations and workplace expectations are essential to achieving stable, long-term operations."
+      ]
+    },
+    {
+      "label": "Part 2",
+      "title": "Jackson & Frank: supporting global expansion with local expertise",
+      "paragraphs": [
+        "Headquartered in the Netherlands, Jackson & Frank is a global provider of tailored, one-stop HR and workforce management solutions. Drawing on local expertise across Europe and an international service network, Jackson & Frank supports businesses in managing their global workforce, including:"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "title": "Global Employment (EOR)",
+      "description": "Employer of Record and international employment solutions to help businesses build and manage overseas teams in compliance with local regulations.",
+      "href": "/employer-of-record"
+    },
+    {
+      "title": "Global Payroll",
+      "description": "International payroll processing, salary payments, tax administration and statutory benefits management.",
+      "href": "/payroll"
+    },
+    {
+      "title": "Global Mobility",
+      "description": "International employee assignments, work permits, visas and cross-border talent mobility.",
+      "href": "/immigration"
+    },
+    {
+      "title": "Global Compliance",
+      "description": "Navigating local labour laws, employment regulations and workforce compliance requirements across different markets.",
+      "href": "/compliance"
+    },
+    {
+      "title": "Global HR Strategy",
+      "description": "International talent strategies, organisational structures and localised HR management approaches aligned with expansion objectives.",
+      "href": "/global-hiring"
+    }
+  ],
+  "outlook": "Looking ahead, Jackson & Frank will continue to draw on its European expertise and cross-border HR capabilities to help more Chinese companies expand efficiently into international markets and achieve sustainable global growth.",
+  "groupPhoto": {
+    "src": "/events/shanghai-2026/conference-group-photo.webp",
+    "alt": "Group photo of participants at the Shanghai Conference on International Business Cooperation at Global Harbor, Shanghai",
+    "width": 1921,
+    "height": 1279
+  },
+  "cta": {
+    "tag": "Expand globally",
+    "title": "Ready to expand your business",
+    "titleAccent": "globally?",
+    "text": "From recruitment and payroll structuring to EOR solutions and cross-border employment compliance, we help businesses build sustainable global employment frameworks that support long-term international growth.",
+    "points": [
+      {
+        "title": "Recruitment",
+        "text": "Find and hire the right local talent in new markets."
+      },
+      {
+        "title": "Payroll structuring",
+        "text": "Compliant salaries, tax and statutory benefits."
+      },
+      {
+        "title": "EOR solutions",
+        "text": "Employ overseas teams without setting up an entity."
+      },
+      {
+        "title": "Cross-border compliance",
+        "text": "Stay aligned with local labour laws in every market."
+      }
+    ]
+  }
+}

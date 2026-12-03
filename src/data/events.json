@@ -1,0 +1,74 @@
+{
+  "metadata": {
+    "title": "Events & Press Releases",
+    "description": "Jackson & Frank events, conference recaps and press releases on global HR, international expansion, EU compliance and cross-border growth."
+  },
+  "categories": [
+    "Event recap",
+    "Press release"
+  ],
+  "events": [
+    {
+      "id": "ciie-2026-compliance-roundtable",
+      "slug": "ciie-2026-compliance-roundtable",
+      "title": "Jackson & Frank Joins CIIE 2026, Sharing European Perspectives on China's Global Expansion",
+      "excerpt": "At the Compliance for Global Expansion event during CIIE 2026, Jackson & Frank joined the roundtable on compliance essentials and best practices in Southeast Asia, Europe, and the Americas.",
+      "startDate": "2026-11-08",
+      "endDate": "2026-11-08",
+      "time": "",
+      "venue": "National Exhibition and Convention Center (Shanghai)",
+      "detailHref": "/resources/events/ciie-2026-compliance-roundtable",
+      "type": "conference",
+      "category": "Event recap",
+      "image": "/events/ciie-2026-compliance-roundtable/pawel-speaking-roundtable.webp",
+      "imageAlt": "Pawel Michalkiewicz speaking during the compliance roundtable at CIIE 2026"
+    },
+    {
+      "id": "ciie-2026",
+      "slug": "ciie-2026",
+      "title": "Jackson & Frank at CIIE 2026: Connecting Chinese Businesses with European Opportunities",
+      "excerpt": "At the 9th China International Import Expo, J&F hosted a Europe Theme Day session with a keynote, a strategic HR partnership signing with Botree, a client case study and a fireside chat.",
+      "startDate": "2026-11-07",
+      "endDate": "2026-11-07",
+      "time": "",
+      "venue": "CIIE, Shanghai",
+      "detailHref": "/resources/events/ciie-2026",
+      "type": "conference",
+      "category": "Event recap",
+      "image": "/events/ciie-2026/team-at-booth.webp",
+      "imageAlt": "The Jackson & Frank team at the Global Service Providers Joint Booth at CIIE 2026"
+    },
+    {
+      "id": "shanghai-international-business-cooperation-2026",
+      "slug": "shanghai-international-business-cooperation-2026",
+      "title": "Shanghai Conference on International Business Cooperation",
+      "excerpt": "Chloe Xu, Global HR Expert at Jackson & Frank, joined a roundtable on China-Europe workplace differences and practical steps for running local operations overseas.",
+      "startDate": "2026-11-06",
+      "endDate": "2026-11-06",
+      "time": "",
+      "venue": "Global Harbor, Shanghai",
+      "detailHref": "/resources/events/shanghai-international-business-cooperation-2026",
+      "type": "conference",
+      "category": "Event recap",
+      "image": "/events/shanghai-2026/roundtable-panel.webp",
+      "imageAlt": "Roundtable panel on stage at the Shanghai Conference on International Business Cooperation"
+    },
+    {
+      "id": "china-europe-2026",
+      "slug": "china-europe-2026",
+      "title": "China to Europe 2026: Scaling Beyond Borders",
+      "excerpt": "Workshops on cross-border M&A strategies, market entry, and EU regulatory frameworks. Join industry leaders and strategists.",
+      "startDate": "2026-03-18",
+      "endDate": "2026-03-18",
+      "time": "15:00",
+      "venue": "The European Museum",
+      "detailHref": "/resources/events/china-europe-2026",
+      "articleHref": "/resources/events/china-europe-2026-article",
+      "type": "conference",
+      "category": "Press release",
+      "image": "/case-study/panel-discussion.avif",
+      "imageAlt": "Panel discussion on stage at China to Europe 2026",
+      "registrationEndDate": "2026-03-17"
+    }
+  ]
+}
