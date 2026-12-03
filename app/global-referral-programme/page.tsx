@@ -442,7 +442,7 @@ export default function GlobalReferralProgrammePage() {
             <div className="grp-faq-layout">
               <div className="grp-faq-sidebar">
                 <h2 className="grp-faq-sidebar-title">
-                  Frequently asked questions
+                  Common questions.
                 </h2>
                 <p className="grp-faq-sidebar-subtitle">
                   Can&apos;t find the answer you need? Speak to our team directly.
